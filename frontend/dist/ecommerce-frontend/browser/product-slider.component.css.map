@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["angular:styles/component:css;0af5dadfc8224478453731692b13943ed1d762f482c015e1d960e24ed7872678;E:/Main/Nodejs-projects/complete-node-bootcamp/frontend/src/app/shared/components/product-slider/product-slider.component.ts"],
+  "sourcesContent": ["\n      .slider-enter {\n        animation: sliderEnter 0.5s ease;\n      }\n\n      @keyframes sliderEnter {\n        from { opacity: 0; transform: translateY(10px); }\n        to { opacity: 1; transform: translateY(0); }\n      }\n    "],
+  "mappings": ";AACM,CAAC;AACC,aAAW,YAAY,KAAK;AAC9B;AAEA,WAHa;AAIX;AAAO,aAAS;AAAG,eAAW,WAAW;AAAO;AAChD;AAAK,aAAS;AAAG,eAAW,WAAW;AAAI;AAC7C;",
+  "names": []
+}

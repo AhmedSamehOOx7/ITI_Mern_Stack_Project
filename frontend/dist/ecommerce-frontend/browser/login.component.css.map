@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["angular:styles/component:css;6d33cd998b739b0c1480d820f2dbc9d479731b8c259336c1a3fb0a101c24abf0;E:/Main/Nodejs-projects/complete-node-bootcamp/frontend/src/app/features/auth/login/login.component.ts"],
+  "sourcesContent": ["\n      .auth-fade {\n        animation: authFade 0.5s ease;\n      }\n\n      .auth-card {\n        animation: cardRise 0.45s ease;\n      }\n\n      @keyframes authFade {\n        from { opacity: 0; }\n        to { opacity: 1; }\n      }\n\n      @keyframes cardRise {\n        from { opacity: 0; transform: translateY(14px); }\n        to { opacity: 1; transform: translateY(0); }\n      }\n    "],
+  "mappings": ";AACM,CAAC;AACC,aAAW,SAAS,KAAK;AAC3B;AAEA,CAAC;AACC,aAAW,SAAS,MAAM;AAC5B;AAEA,WAPa;AAQX;AAAO,aAAS;AAAG;AACnB;AAAK,aAAS;AAAG;AACnB;AAEA,WARa;AASX;AAAO,aAAS;AAAG,eAAW,WAAW;AAAO;AAChD;AAAK,aAAS;AAAG,eAAW,WAAW;AAAI;AAC7C;",
+  "names": []
+}

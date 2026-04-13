@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/features/not-found/not-found.component.ts"],
+  "sourcesContent": ["import { Component } from '@angular/core';\r\nimport { RouterLink } from '@angular/router';\r\n\r\n@Component({\r\n  selector: 'app-not-found',\r\n  standalone: true,\r\n  imports: [RouterLink],\r\n  template: `\r\n    <section class=\"bg-white rounded-lg shadow p-8 text-center max-w-xl mx-auto\">\r\n      <h1 class=\"text-4xl font-bold text-gray-800 mb-3\">404</h1>\r\n      <p class=\"text-gray-600 mb-5\">The page you are looking for does not exist.</p>\r\n      <a routerLink=\"/\" class=\"bg-accent text-white px-4 py-2 rounded\">Back to Home</a>\r\n    </section>\r\n  `\r\n})\r\nexport class NotFoundComponent {}\r\n"],
+  "mappings": ";;;;;;;;;;;;;;AAeM,IAAO,oBAAP,MAAO,mBAAiB;;;uBAAjB,oBAAiB;IAAA;EAAA;;yEAAjB,oBAAiB,WAAA,CAAA,CAAA,eAAA,CAAA,GAAA,YAAA,MAAA,UAAA,CAAA,6BAAA,GAAA,OAAA,GAAA,MAAA,GAAA,QAAA,CAAA,CAAA,GAAA,YAAA,cAAA,UAAA,OAAA,eAAA,YAAA,SAAA,GAAA,CAAA,GAAA,YAAA,aAAA,iBAAA,MAAA,GAAA,CAAA,GAAA,iBAAA,MAAA,GAAA,CAAA,cAAA,KAAA,GAAA,aAAA,cAAA,QAAA,QAAA,SAAA,CAAA,GAAA,UAAA,SAAA,2BAAA,IAAA,KAAA;AAAA,UAAA,KAAA,GAAA;AAP1B,QAAA,yBAAA,GAAA,WAAA,CAAA,EAA6E,GAAA,MAAA,CAAA;AACzB,QAAA,iBAAA,GAAA,KAAA;AAAG,QAAA,uBAAA;AACrD,QAAA,yBAAA,GAAA,KAAA,CAAA;AAA8B,QAAA,iBAAA,GAAA,8CAAA;AAA4C,QAAA,uBAAA;AAC1E,QAAA,yBAAA,GAAA,KAAA,CAAA;AAAiE,QAAA,iBAAA,GAAA,cAAA;AAAY,QAAA,uBAAA,EAAI;;sBAL3E,UAAU,GAAA,eAAA,EAAA,CAAA;EAAA;;;6EAST,mBAAiB,EAAA,WAAA,qBAAA,UAAA,yDAAA,YAAA,GAAA,CAAA;AAAA,GAAA;",
+  "names": []
+}

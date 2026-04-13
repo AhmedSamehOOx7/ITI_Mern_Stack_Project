@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/shared/components/spinner/spinner.component.ts"],
+  "sourcesContent": ["import { Component, Input } from '@angular/core';\r\nimport { NgIf } from '@angular/common';\r\n\r\n@Component({\r\n  selector: 'app-spinner',\r\n  standalone: true,\r\n  imports: [NgIf],\r\n  template: `\r\n    <div *ngIf=\"show\" class=\"flex justify-center items-center py-8\">\r\n      <div class=\"h-10 w-10 border-4 border-gray-300 border-t-accent rounded-full animate-spin\"></div>\r\n    </div>\r\n  `\r\n})\r\nexport class SpinnerComponent {\r\n  @Input() show = false;\r\n}\r\n"],
+  "mappings": ";;;;;;;;;;;;;;;AAQI,IAAA,yBAAA,GAAA,OAAA,CAAA;AACE,IAAA,oBAAA,GAAA,OAAA,CAAA;AACF,IAAA,uBAAA;;;AAGE,IAAO,mBAAP,MAAO,kBAAgB;EAV7B,cAAA;AAWW,SAAA,OAAO;;;;uBADL,mBAAgB;IAAA;EAAA;;yEAAhB,mBAAgB,WAAA,CAAA,CAAA,aAAA,CAAA,GAAA,QAAA,EAAA,MAAA,OAAA,GAAA,YAAA,MAAA,UAAA,CAAA,6BAAA,GAAA,OAAA,GAAA,MAAA,GAAA,QAAA,CAAA,CAAA,SAAA,yCAAA,GAAA,MAAA,GAAA,CAAA,GAAA,QAAA,kBAAA,gBAAA,MAAA,GAAA,CAAA,GAAA,QAAA,QAAA,YAAA,mBAAA,mBAAA,gBAAA,cAAA,CAAA,GAAA,UAAA,SAAA,0BAAA,IAAA,KAAA;AAAA,UAAA,KAAA,GAAA;AALzB,QAAA,qBAAA,GAAA,iCAAA,GAAA,GAAA,OAAA,CAAA;;;AAAM,QAAA,qBAAA,QAAA,IAAA,IAAA;;sBAFE,IAAI,GAAA,eAAA,EAAA,CAAA;EAAA;;;6EAOH,kBAAgB,EAAA,WAAA,oBAAA,UAAA,+DAAA,YAAA,GAAA,CAAA;AAAA,GAAA;",
+  "names": []
+}
